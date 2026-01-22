@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <title>plaayzin</title>
+    </head>
+    <body>
+    <h1>Devil May Cry</h1>
+    <h2>Biografia</h2>
+    <p><strong><u>Dante</u></strong> é o protagonista de Devil May Cry,  <mark>um caçador de demônios meio-humano, meio-demônio</mark><sup>😈</sup>, filho do lendário demônio Sparda e da humana Eva, irmão gêmeo de Vergil, que se dedica a exterminar demônios após sua mãe ser morta em sua infância, levando-o a viver como um mercenário sob o nome de Anthony "Tony" Redgrave. Ele opera sua agência "Devil May Cry", lidando com o sobrenatural, usando sua força demoníaca e habilidades sobre-humanas, e carregando uma culpa profunda pela perda de sua família, especialmente de Vergil, a quem ele acredita estar morto. </p> 
+    <blockquote>
+        <i>JACKPOT!!!!`</i>
+    </blockquote>
+    <H2>Historia de Sparda</H2>
+    <p> <strong><u>Sparda</u></strong>, conhecido como o "Dark Knight" (Cavaleiro das Trevas), é uma figura lendária no universo de Devil May Cry. Originalmente um demônio poderoso, Sparda se rebelou contra seus próprios semelhantes para proteger a humanidade. Ele travou uma guerra contra os demônios e, eventualmente, selou o Reino dos Demônios, sacrificando sua própria existência para garantir a segurança dos humanos. Sparda é também o pai de Dante e Vergil, e sua herança demoníaca desempenha um papel crucial na história da série.</p>
+    </body>
+</html>
